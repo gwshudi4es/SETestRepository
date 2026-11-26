@@ -1,6 +1,4 @@
-﻿// дарова123123123
-
-#include <iostream> // Input/Output Stream
+﻿#include <iostream> // Input/Output Stream
 #include <sstream> 
 #include <iomanip> // Input/Output Manipulators
 #include <cmath> // C++ Math
