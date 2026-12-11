@@ -1,6 +1,4 @@
-﻿// again bro?
-
-#include <iostream> // Input/Output Stream
+﻿#include <iostream> // Input/Output Stream
 #include <sstream>  // String streams: parsing numbers from a line of text
 #include <iomanip>  // Input/Output Manipulators
 #include <cmath>    // C++ Math
